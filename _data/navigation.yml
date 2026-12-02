@@ -1,0 +1,7 @@
+main:
+  - title: "דף הבית"
+    url: /
+  - title: "קריאת התצפיות"
+    url: /lessons/readings/
+  - title: "דוח למשמרת"
+    url: /lessons/report/

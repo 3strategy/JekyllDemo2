@@ -1,0 +1,26 @@
+title: "מעבדת המגדלור"
+description: "שני שיעורי תכנות קצרים בתחנת תצפית דמיונית."
+url: "https://3strategy.github.io"
+baseurl: "/JekyllDemo2"
+copyright_url: "/JekyllDemo2/"
+
+remote_theme: mmistakes/minimal-mistakes@4.28.1
+locale: he
+direction: rtl
+
+atom_feed:
+  hide: true
+
+plugins:
+  - jekyll-remote-theme
+  - jekyll-include-cache
+
+defaults:
+  - scope:
+      path: ""
+    values:
+      layout: single
+      classes: wide
+
+exclude:
+  - README.md
